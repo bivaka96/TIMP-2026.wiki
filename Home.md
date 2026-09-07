@@ -41,11 +41,10 @@ TIMP_2026/
 
 ---
 
-## Навигация по Wiki
+## UML Диаграммы
 
-- [[Архитектура системы]]
-- [[Протокол сервера]]
-- [[Алгоритмы]]
-- [[Сборка и запуск]]
-- [[UML диаграммы]]
-- [[Тестирование]]
+### Class Diagram (Диаграмма классов)
+![Class Diagram](https://github.com/bivaka96/TIMP-2026/blob/main/Docs/diagrams/classdiagram.png)
+
+### Use Case (Диаграмма вариантов использования)
+![Use Case Diagram](https://github.com/bivaka96/TIMP-2026/blob/main/Docs/diagrams/usecase.png)
